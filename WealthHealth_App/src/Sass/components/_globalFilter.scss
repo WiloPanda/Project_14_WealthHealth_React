@@ -1,0 +1,15 @@
+.filter {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 15px;
+    align-items: center;
+
+    &-label {
+        margin-right: 8px;
+        font-weight: 500;
+    }
+
+    &-input {
+        width: 200px;
+    }
+}

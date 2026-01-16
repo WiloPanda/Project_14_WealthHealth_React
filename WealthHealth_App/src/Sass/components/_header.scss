@@ -1,0 +1,53 @@
+@use '../base/variables' as *;
+
+.header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 40px;
+    background-color: $black;
+    min-width: 50rem;
+
+    &__app {
+        display: flex;
+        align-items: center;
+        text-decoration: none;
+        gap: 30px;
+
+        &-logo {
+            width: 100px;
+            height: auto;
+            padding: 10px 10px 10px 0px;
+        }
+
+        &-name {
+            color: $white;
+        }
+    }
+
+    &__title {
+        color: $white;
+    }
+
+    &__nav {
+        display: flex;
+        gap: 50px;
+        align-items: center;
+
+        &-link {
+            text-decoration: none;
+            color: $white;
+            font-size: 18px;
+
+            &:hover {
+                color: $green-secondary;
+            }
+        }
+    }
+
+}
+
+nav a.active {
+    color: $green-secondary;
+}

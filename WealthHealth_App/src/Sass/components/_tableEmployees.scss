@@ -1,0 +1,23 @@
+.table-container {
+    display: flex;
+    flex-flow: column;
+
+    .table-footer {
+        margin-top: -45px;
+        margin-bottom: 10px;
+        position: relative;
+        z-index: 1;
+        width: fit-content;
+
+
+        .entries-selector {
+            display: flex;
+            align-items: center;
+
+            .ant-select {
+                margin: 0 8px;
+                width: 70px;
+            }
+        }
+    }
+}
