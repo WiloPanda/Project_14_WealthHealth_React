@@ -1,7 +1,15 @@
 {
   "name": "wealthhealth-app",
+  "author": "Wilo",
+  "description": "HRnet application React for employee management. Create Employee to add new employees and Current Employees to view the employee list with search and sort functionalities.",
   "private": true,
-  "version": "0.0.0",
+  "keywords": [
+    "HRnet",
+    "Wealth",
+    "Health"
+  ],
+  "url": "https://github.com/WiloPanda/Project_14_WealthHealth_React",
+  "version": "0.1.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -12,7 +20,7 @@
   "dependencies": {
     "@reduxjs/toolkit": "^2.11.2",
     "antd": "^6.1.4",
-    "hrnet-custom-modal-wealth-health": "^0.1.0",
+    "hrnet-custom-modal-wealth-health": "^0.1.8",
     "react": "^19.2.3",
     "react-dom": "^19.2.3",
     "react-redux": "^9.2.0",
